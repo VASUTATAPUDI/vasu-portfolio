@@ -1,4 +1,3 @@
-
 import { motion } from "framer-motion";
 import {
   ArrowDownRight,
@@ -165,9 +164,9 @@ function App() {
           >
             Flutter Developer
             <br />
-            building apps for
+            building cross-platform apps
             <br />
-            <span>real-world impact.</span>
+            <span>for real-world impact.</span>
           </motion.h1>
 
           <motion.p
@@ -176,11 +175,11 @@ function App() {
             animate={{ opacity: 1 }}
             transition={{ duration: 0.7, delay: 0.3 }}
           >
-            I'm Vasu Tatapudi, a Flutter Developer with 2+ years of
-            experience building cross-platform applications for Android,
-            Web and Windows. I work with Flutter, Dart, state management,
-            REST APIs and third-party integrations to create reliable
-            applications.
+            I'm Vasu Tatapudi, a Flutter Developer with 2+ years
+            of professional experience building applications for
+            Android, Web and Windows. I specialize in Flutter,
+            Dart, state management, REST API integration and
+            third-party services.
           </motion.p>
 
           <motion.div
@@ -268,26 +267,28 @@ function App() {
 
           <div className="about-detail">
             <p>
-              I'm a Software Engineer and Flutter Developer with
-              2+ years of professional experience building
+              I am a Flutter Developer with 2+ years of professional
+              experience designing, developing and maintaining
               cross-platform applications for Android, Web and
-              Windows. I've contributed to consumer-facing products,
-              enterprise applications and business solutions.
+              Windows. I have contributed to consumer-facing
+              products, enterprise applications and business
+              solutions.
             </p>
 
             <p>
-              My development experience includes Flutter, Dart,
-              Provider, Riverpod, MVVM, REST API integration,
-              SQLite, Supabase and Firebase. I also work with
-              third-party services such as Google Maps,
-              authentication and payment integrations.
+              My technical expertise includes Flutter, Dart,
+              Provider, Riverpod, BLoC, MVVM architecture,
+              REST API integration, SQLite, Supabase and Firebase.
+              I also have hands-on experience integrating third-party
+              services such as Google Maps, authentication,
+              push notifications and payment gateways.
             </p>
 
             <p>
-              I focus on writing maintainable code, building
-              responsive interfaces, improving application
-              performance and delivering practical solutions
-              through continuous learning and collaboration.
+              I focus on building responsive user interfaces,
+              writing clean and maintainable code, optimizing
+              application performance and delivering reliable
+              solutions that meet real-world business requirements.
             </p>
 
             <a className="text-link" href="#projects">
@@ -385,7 +386,7 @@ function App() {
               WILLWING TECH SERVICES PVT. LTD.
             </span>
 
-            <h3>Software Engineer / Flutter Developer</h3>
+            <h3>Flutter Developer</h3>
 
             <p>
               Developing and maintaining cross-platform applications
@@ -505,7 +506,6 @@ function App() {
           </div>
         </div>
       </section>
-
 
       {/* Project Case Study Popup */}
       {selectedProject && (
@@ -636,7 +636,6 @@ function App() {
         </div>
       )}
 
-
       {/* Contact */}
       <section className="contact-section section-shell" id="contact">
         <span className="eyebrow">05 / GET IN TOUCH</span>
@@ -685,7 +684,7 @@ function App() {
           </a>
 
           <a
-            href="https://github.com/Vasu-Flutter"
+            href="https://github.com/VASUTATAPUDI"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
@@ -719,4 +718,5 @@ function App() {
     </main>
   );
 }
+
 export default App;
