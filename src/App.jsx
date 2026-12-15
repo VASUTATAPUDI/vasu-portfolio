@@ -205,7 +205,7 @@ function App() {
           transition={{ duration: 0.9, delay: 0.2 }}
         >
           <div className="art-topline">
-            <span>01 / 05</span>
+            <span></span>
           </div>
 
           <div className="art-monogram">V</div>
