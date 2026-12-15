@@ -377,8 +377,6 @@ function App() {
         >
           <div className="experience-date">
             MAY 2024 — PRESENT
-            <br />
-            <span>2+ YEARS</span>
           </div>
 
           <div className="experience-main">

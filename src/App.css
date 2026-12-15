@@ -1530,3 +1530,649 @@ body {
     gap: 8px;
   }
 }
+
+
+
+/* =========================================
+   MOBILE RESPONSIVE IMPROVEMENTS
+   Applies ONLY to screens 650px and below
+========================================= */
+
+@media (max-width: 650px) {
+
+  /* General mobile improvements */
+
+  html {
+    scroll-padding-top: 85px;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .section-shell {
+    width: calc(100% - 36px);
+  }
+
+  section[id] {
+    scroll-margin-top: 82px;
+  }
+
+  /* Mobile navigation */
+
+  .site-header {
+    position: sticky;
+    top: 0;
+    height: 68px;
+    padding: 0 18px;
+    z-index: 1000;
+  }
+
+  .brand {
+    font-size: 23px;
+    letter-spacing: -1.5px;
+  }
+
+  .menu-toggle {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(0, 229, 255, 0.25);
+    border-radius: 10px;
+    background: rgba(0, 229, 255, 0.06);
+    cursor: pointer;
+  }
+
+  .navigation {
+    top: 68px;
+    left: 0;
+    right: 0;
+    padding: 18px;
+    gap: 5px;
+    background: rgba(8, 11, 24, 0.97);
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.35);
+  }
+
+  .navigation a {
+    min-height: 46px;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    border-radius: 8px;
+    font-size: 14px;
+  }
+
+  .navigation a:active {
+    background: rgba(0, 229, 255, 0.08);
+  }
+
+  .navigation .nav-contact {
+    margin-top: 8px;
+    min-height: 46px;
+  }
+
+  /* Hero section */
+
+  .hero {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-top: 48px;
+    padding-bottom: 85px;
+  }
+
+  /* Reorder hero content without changing JSX */
+
+  .hero-copy {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero-copy > h1 {
+    order: 1;
+    font-size: clamp(34px, 8.5vw, 48px);
+    line-height: 1.17;
+    letter-spacing: -2px;
+    overflow-wrap: break-word;
+  }
+
+  .hero-copy > .hero-description {
+    order: 2;
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.85;
+  }
+
+  /* Keep one button group on mobile */
+
+  .hero-copy > .hero-actions:first-child {
+    order: 3;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 25px;
+  }
+
+  .hero-copy > .hero-actions:last-child {
+    display: none;
+  }
+
+  .hero-actions a {
+    width: 100%;
+    min-height: 52px;
+    justify-content: center;
+    font-size: 14px;
+  }
+
+  .hero-art {
+    width: 100%;
+    min-height: 290px;
+    padding: 21px;
+    border-radius: 20px;
+  }
+
+  .art-topline {
+    font-size: 9px;
+    letter-spacing: 1.2px;
+  }
+
+  .art-monogram {
+    font-size: clamp(150px, 42vw, 190px);
+    letter-spacing: -15px;
+  }
+
+  .art-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .art-bottom strong {
+    font-size: 12px;
+  }
+
+  .art-location {
+    font-size: 11px;
+  }
+
+  .art-orbit {
+    width: 280px;
+    height: 280px;
+  }
+
+  .orbit-two {
+    width: 360px;
+    height: 360px;
+  }
+
+  .hero-index {
+    bottom: 28px;
+    font-size: 9px;
+  }
+
+  /* Introduction strip */
+
+  .intro-inner {
+    min-height: auto;
+    padding: 22px 0;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 9px;
+    letter-spacing: 1.2px;
+  }
+
+  .intro-inner span:nth-child(even) {
+    display: none;
+  }
+
+  /* Common section spacing */
+
+  .content-section,
+  .expertise-section .content-section,
+  .projects-section .content-section {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .section-heading {
+    margin-bottom: 34px;
+  }
+
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.2px;
+    margin-bottom: 17px;
+  }
+
+  .section-heading h2,
+  .contact-section h2 {
+    font-size: clamp(30px, 7.5vw, 42px);
+    line-height: 1.2;
+    letter-spacing: -1.8px;
+  }
+
+  .section-intro {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-top: 15px;
+  }
+
+  /* About section */
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .about-lead {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 1.45;
+  }
+
+  .about-detail p {
+    font-size: 14px;
+    line-height: 1.85;
+    margin-bottom: 17px;
+  }
+
+  .text-link {
+    min-height: 44px;
+    font-size: 13px;
+  }
+
+  /* Technical expertise */
+
+  .expertise-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .expertise-item {
+    min-height: auto;
+    padding: 24px 21px;
+    border-radius: 16px;
+  }
+
+  .expertise-icon {
+    margin-bottom: 20px;
+  }
+
+  .item-number {
+    top: 26px;
+    right: 21px;
+    font-size: 9px;
+  }
+
+  .expertise-item h3 {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  .expertise-item p {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  .skill-list {
+    gap: 7px;
+    margin-top: 18px;
+  }
+
+  .skill-list span,
+  .experience-tags span,
+  .project-stack span {
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+
+  /* Professional experience */
+
+  .experience-row {
+    grid-template-columns: 1fr;
+    gap: 23px;
+    padding: 28px 0;
+  }
+
+  .experience-date {
+    font-size: 10px;
+    line-height: 1.8;
+  }
+
+  .experience-company {
+    font-size: 9px;
+    line-height: 1.7;
+  }
+
+  .experience-main h3 {
+    font-size: 23px;
+    margin: 12px 0;
+  }
+
+  .experience-main p {
+    font-size: 13px;
+    line-height: 1.85;
+    margin-bottom: 12px;
+  }
+
+  .experience-tags {
+    gap: 7px;
+    margin-top: 18px;
+  }
+
+  /* Featured projects */
+
+  .project-row {
+    grid-template-columns: 43px minmax(0, 1fr);
+    gap: 13px;
+    padding: 28px 0;
+  }
+
+  .project-identity {
+    gap: 17px;
+  }
+
+  .project-number {
+    font-size: 9px;
+  }
+
+  .project-symbol {
+    width: 40px;
+    height: 40px;
+    font-size: 21px;
+    border-radius: 11px;
+  }
+
+  .project-content {
+    min-width: 0;
+  }
+
+  .project-content > .eyebrow {
+    font-size: 8px;
+    line-height: 1.6;
+    letter-spacing: 1px;
+  }
+
+  .project-content h3 {
+    font-size: clamp(20px, 5.5vw, 25px);
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+  }
+
+  .project-period {
+    display: inline-block;
+    margin-top: 5px;
+    font-size: 9px;
+    line-height: 1.7;
+  }
+
+  .project-content > p {
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 15px;
+  }
+
+  .project-content .contribution {
+    margin-top: 10px;
+  }
+
+  .project-stack {
+    gap: 7px;
+    margin-top: 17px;
+  }
+
+  .project-action {
+    grid-column: 2;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top: 2px;
+  }
+
+  .project-action a,
+  .project-action button {
+    min-height: 44px;
+    font-size: 10px;
+  }
+
+  /* Project details popup */
+
+  .project-modal-overlay {
+    padding: 12px;
+    align-items: center;
+  }
+
+  .project-modal {
+    width: 100%;
+    max-width: 520px;
+    max-height: calc(100dvh - 24px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 34px 20px 24px;
+    border-radius: 18px;
+  }
+
+  .project-modal-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .project-modal > .eyebrow {
+    max-width: calc(100% - 42px);
+    font-size: 8px;
+    line-height: 1.6;
+  }
+
+  .project-modal h2 {
+    font-size: 27px;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+
+  .project-modal-period {
+    font-size: 11px;
+    line-height: 1.7;
+  }
+
+  .project-modal-divider {
+    margin: 21px 0;
+  }
+
+  .project-modal h3 {
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 22px 0 9px;
+  }
+
+  .project-modal p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .case-study-flow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+  }
+
+  .case-study-flow span {
+    font-size: 10px;
+    padding: 8px 10px;
+  }
+
+  .case-study-flow svg {
+    width: 13px;
+  }
+
+  .case-study-tech-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .case-study-tech {
+    padding: 11px;
+    font-size: 12px;
+  }
+
+  .case-study-list {
+    gap: 10px;
+    padding-left: 18px;
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .project-modal-done {
+    width: 100%;
+    min-height: 46px;
+    justify-content: center;
+    margin-top: 25px;
+    font-size: 13px;
+  }
+
+  /* Contact section */
+
+  .contact-section {
+    padding-top: 78px;
+    padding-bottom: 70px;
+  }
+
+  .contact-section h2 {
+    margin-bottom: 20px;
+  }
+
+  .contact-section > p {
+    font-size: 13px;
+    line-height: 1.85;
+  }
+
+  .contact-email {
+    width: 100%;
+    gap: 9px;
+    margin-top: 28px;
+    padding-bottom: 14px;
+    font-size: clamp(13px, 4vw, 17px);
+    overflow-wrap: anywhere;
+  }
+
+  .contact-email svg {
+    flex-shrink: 0;
+  }
+
+  .contact-email svg:first-child,
+  .contact-email svg:last-child {
+    width: 17px;
+  }
+
+  .contact-meta {
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 24px;
+    font-size: 12px;
+  }
+
+  .social-links {
+    gap: 12px;
+    margin-top: 25px;
+  }
+
+  .social-links a {
+    width: 46px;
+    height: 46px;
+  }
+
+  /* Footer */
+
+  .site-footer {
+    min-height: auto;
+    padding: 23px 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .site-footer .brand {
+    font-size: 23px;
+  }
+
+  .site-footer > a:last-child {
+    font-size: 11px;
+  }
+
+  .site-footer span {
+    order: 3;
+    width: 100%;
+    font-size: 10px;
+    line-height: 1.7;
+  }
+
+  /* Better touch interaction */
+
+  .button-primary,
+  .button-secondary,
+  .navigation a,
+  .project-action a,
+  .project-action button,
+  .social-links a,
+  .project-modal button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: 4px;
+  }
+}
+
+/* Extra-small phones */
+
+@media (max-width: 380px) {
+
+  .section-shell {
+    width: calc(100% - 30px);
+  }
+
+  .site-header {
+    padding: 0 15px;
+  }
+
+  .brand {
+    font-size: 21px;
+  }
+
+  .hero-copy > h1 {
+    font-size: 33px;
+    letter-spacing: -1.7px;
+  }
+
+  .hero-art {
+    min-height: 260px;
+    padding: 17px;
+  }
+
+  .art-monogram {
+    font-size: 145px;
+  }
+
+  .project-row {
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 11px;
+  }
+
+  .project-symbol {
+    width: 35px;
+    height: 35px;
+    font-size: 19px;
+  }
+
+  .contact-email {
+    font-size: 12px;
+    gap: 7px;
+  }
+}
