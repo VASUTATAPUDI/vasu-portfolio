@@ -205,7 +205,6 @@ function App() {
           transition={{ duration: 0.9, delay: 0.2 }}
         >
           <div className="art-topline">
-            <span>DEVELOPER PROFILE</span>
             <span>01 / 05</span>
           </div>
 
